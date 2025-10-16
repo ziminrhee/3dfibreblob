@@ -7,6 +7,7 @@ export default function Home() {
       <Canvas camera={{ position: [0.0, 0.0, 8.0] }}>
         <Blob />
       </Canvas>
+      <div className="glass-overlay"></div>
     </div>
   );
 }
